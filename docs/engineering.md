@@ -4,6 +4,8 @@ This document is the technical side of the public BetterTrade showcase.
 
 The production repository is private, so this is not a source dump. It is a high-level walkthrough of the architecture, data flow, product constraints, and engineering decisions behind the app.
 
+The [December maintenance checkpoint](maintenance-engineering.md) documents synthetic cache-operation evidence and the boundary between engineering validation and release acceptance.
+
 ## 1. the shape of the app
 
 BetterTrade is a Flutter application, but the interesting part is not really Flutter itself. The app has several systems that all need to agree on the same trade data:
