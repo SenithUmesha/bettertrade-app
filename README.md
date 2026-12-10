@@ -32,6 +32,12 @@
 
 ---
 
+## product and source checkpoint
+
+BetterTrade is publicly available on the App Store and Google Play. The December 2026 source checkpoint is **2.21.27+75**. Store approval, rollout, backend enforcement and terminal compatibility are separate from source completion.
+
+The recent source line focuses on evidence-linked Trading Insights, streamlined reviews with ratings and categorized tags, account-scoped import deduplication, trusted trade mutations, entitlement reconciliation, and account deletion/save reliability. Daily Journal and Missed Setups are disabled in this source line; historical records remain preserved.
+
 ## this started smaller
 
 BetterTrade started as a simple trade journal.
@@ -84,7 +90,7 @@ Fast-entry helpers remember repeated context too, because a journal is not very 
 
 BetterTrade has a dedicated review workflow instead of treating a closed trade as finished.
 
-Pending reviews, completed reviews, daily journaling, focus rules, mood/context checks, and weekly summaries keep the learning loop separate from the raw trade list.
+Pending and completed reviews, trade ratings, takeaways, categorized tags, focus-rule follow-through and weekly summaries keep the learning loop separate from the raw trade list.
 
 ### 📊 Analytics that go past win rate
 
@@ -98,7 +104,7 @@ That includes things like:
 - risk behavior and position-sizing context
 - mistake cost and rule-breaking impact
 - review coverage and checklist follow-through
-- trend analysis and trader-health style scoring
+- measured-R rolling performance and evidence-linked insights
 
 A lot of these calculations are derived from the journal itself instead of being stored as permanent summary values.
 
@@ -112,7 +118,7 @@ The point is not to pretend the app can predict markets. It is to surface patter
 
 Manual logging is only one path.
 
-BetterTrade also supports structured imports and MetaTrader 5 workflows, including HTML/CSV history import and MT5 Auto Sync for automatic closed-trade capture.
+BetterTrade also supports structured imports and MetaTrader 5 workflows, including HTML/CSV history import and MT5 Auto Sync for eligible verified accounts. The current source supports open-position updates and final-close reconciliation into the same journal trade; actual terminal delivery depends on deployment and device verification.
 
 Import fingerprints and duplicate protection matter here because analytics become useless very quickly if the same trade gets counted twice.
 
@@ -158,7 +164,9 @@ That split keeps the architecture practical instead of forcing every feature thr
 
 ### making Free and Pro share one product
 
-The app has one journal experience with access rules layered around deeper analytics, automation, imports/exports, customization, screenshot limits, and ad-free usage.
+Both Free and Pro offer unlimited manual logging, full trade history, CSV/JSON trade-history export, eligible MT5 Auto Sync and no ads. Pro focuses on deeper analytics, evidence-linked insights, personal-rule improvement, expanded imports and screenshot capacity. Reference US prices are $4.99/month and $29.99/year; actual store terms and prices apply.
+
+The December source reduces Free allowances to one import per month (up to 50 new trades), five saved tags, two templates/playbooks combined, ten screenshot uploads per month (25 MiB), and four weeks of reports. Exported trade records are not a complete media backup. Current store availability and backend enforcement may vary by rollout.
 
 Keeping those rules centralized was important — feature gating scattered through random widgets gets ugly very fast.
 
