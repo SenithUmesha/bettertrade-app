@@ -34,7 +34,7 @@
 
 ## product and source checkpoint
 
-BetterTrade is publicly available on the App Store and Google Play. The December 2026 source checkpoint is **2.21.27+75**. Store approval, rollout, backend enforcement and terminal compatibility are separate from source completion.
+BetterTrade is publicly available on the App Store and Google Play. The December 2026 source checkpoint is **2.21.27+75**. The [US App Store](https://apps.apple.com/us/app/bettertrade-trading-journal/id6788230172) lists **2.21.27** (checked December 11, 2026). The Google Play listing still reports its November 4 update; Android availability of this source version, backend enforcement and terminal compatibility are not independently confirmed. Store descriptions may lag the implemented product model.
 
 The recent source line focuses on evidence-linked Trading Insights, streamlined reviews with ratings and categorized tags, account-scoped import deduplication, trusted trade mutations, entitlement reconciliation, and account deletion/save reliability. Daily Journal and Missed Setups are disabled in this source line; historical records remain preserved.
 
