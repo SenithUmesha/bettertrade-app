@@ -415,7 +415,7 @@ App Check adds another layer around Firebase-backed production traffic.
 
 ## 18. release engineering
 
-The December 2026 source checkpoint is 2.21.27+75. Recent work includes categorized tags, required trade ratings, review and Insights polish, duplicate-aware imports, entitlement reconciliation, and improved account deletion and save performance. Daily Journal and Missed Setups are disabled in this source line while historical records remain preserved. Source completion does not establish store approval or production backend rollout.
+The December 2026 source checkpoint is 2.21.27+75. Recent work includes categorized tags, required trade ratings, review and Insights polish, duplicate-aware imports, entitlement reconciliation, and improved account deletion and save performance. Daily Journal and Missed Setups are disabled in this source line while historical records remain preserved. The US App Store lists 2.21.27 (checked December 11, 2026); Google Play still shows its November 4 update. Exact signed builds, Android rollout and production backend enforcement remain separate verification boundaries.
 
 The production repository uses GitHub Actions as a quality gate.
 
