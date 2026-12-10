@@ -236,22 +236,18 @@ BetterTrade has a separate review workspace so a user can see what still needs r
 The wider loop includes:
 
 ```text
-pre-session journal
-        ↓
 trade plan / context
         ↓
 trade execution
         ↓
 trade review
         ↓
-daily journal
-        ↓
 weekly report
         ↓
 next focus rule
 ```
 
-This is also why reminders are tied to missing review/journal work rather than simply telling someone to "log a trade" every day.
+This is also why reminders are tied to missing review work rather than simply telling someone to "log a trade" every day.
 
 ## 9. import pipeline
 
@@ -307,7 +303,7 @@ mobile journal
 
 The mobile app handles pairing and setup. A generated credential/API-key flow connects the user's BetterTrade account to the MT5-side integration.
 
-The EA sends closed-trade data through the Worker, which acts as the narrow public boundary rather than exposing Firebase internals directly to the MT5 client.
+The current source supports open-position updates and final-close reconciliation through the Worker, which acts as a narrow public boundary rather than exposing Firebase internals directly to the MT5 client. Pending orders are not journal trades; actual terminal delivery requires deployment and device verification.
 
 The mobile side can then treat automatically captured trades like any other normalized journal records.
 
@@ -337,9 +333,9 @@ The Worker gives the app a controlled upload/delete boundary and keeps storage c
 
 BetterTrade uses one product with centrally defined access limits rather than maintaining separate app variants.
 
-The Free tier is intentionally useful enough for long-term manual journaling. Pro is focused on additional depth and automation such as advanced analytics, the full insight layer, MT5 Auto Sync, larger import/export access, additional customization/storage, and ad-free usage.
+Free supports unlimited manual journaling, full trade history, CSV/JSON trade-history export, and eligible MT5 Auto Sync. Both tiers are ad-free. Pro focuses on deeper analytics, evidence-linked insights, personal-rule improvement, expanded import allowances and screenshot capacity. The December source limits Free to one import/month (50 new trades), five saved tags, two templates/playbooks combined, ten screenshot uploads/month (25 MiB), and four weeks of reports. Trade exports are not full media backups.
 
-Product limits are centralized in the domain layer rather than copied into individual pages.
+Product limits are centralized rather than copied into individual pages. The December source moves authoritative access, quota decisions, trade mutations and import reconciliation behind trusted backend boundaries; rollout and enforcement are separately verified.
 
 That matters because a rule such as an import limit may need to be respected by:
 
@@ -413,11 +409,13 @@ The goal is not to precompute everything. It is to keep expensive work away from
 
 Production debugging uses Firebase Crashlytics together with application analytics/events.
 
-The app also has platform and release-specific behavior — billing, sign-in providers, consent, ads, notifications, store links — so observability is especially useful for understanding failures that only happen in release builds or on one platform.
+The app also has platform and release-specific behavior — billing, sign-in providers, consent, notifications, store links — so observability is especially useful for understanding failures that only happen in release builds or on one platform.
 
 App Check adds another layer around Firebase-backed production traffic.
 
 ## 18. release engineering
+
+The December 2026 source checkpoint is 2.21.27+75. Recent work includes categorized tags, required trade ratings, review and Insights polish, duplicate-aware imports, entitlement reconciliation, and improved account deletion and save performance. Daily Journal and Missed Setups are disabled in this source line while historical records remain preserved. Source completion does not establish store approval or production backend rollout.
 
 The production repository uses GitHub Actions as a quality gate.
 
