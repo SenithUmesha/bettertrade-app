@@ -70,16 +70,20 @@ It is a journal and analytics product — not a broker, signal service, or trade
 
 ## a quick look
 
+Screenshots from the current [product website](https://www.bettertrades.net/), preserved here in the same gallery order.
+
 <p align="center">
-  <img src="https://www.bettertrades.net/assets/images/screenshot-1.png" width="30%" alt="BetterTrade screenshot 1" />
-  <img src="https://www.bettertrades.net/assets/images/screenshot-2.png" width="30%" alt="BetterTrade screenshot 2" />
-  <img src="https://www.bettertrades.net/assets/images/screenshot-3.png" width="30%" alt="BetterTrade screenshot 3" />
+  <img src="assets/screenshots/2.png" width="23%" alt="BetterTrade Journal and review queue" />
+  <img src="assets/screenshots/3.png" width="23%" alt="BetterTrade Quick review and trade rating" />
+  <img src="assets/screenshots/4.png" width="23%" alt="BetterTrade Trading calendar" />
+  <img src="assets/screenshots/1.png" width="23%" alt="BetterTrade Insights overview" />
 </p>
 
 <p align="center">
-  <img src="https://www.bettertrades.net/assets/images/screenshot-4.png" width="30%" alt="BetterTrade screenshot 4" />
-  <img src="https://www.bettertrades.net/assets/images/screenshot-5.png" width="30%" alt="BetterTrade screenshot 5" />
-  <img src="https://www.bettertrades.net/assets/images/screenshot-6.png" width="30%" alt="BetterTrade screenshot 6" />
+  <img src="assets/screenshots/5.png" width="23%" alt="BetterTrade Insights Edge breakdowns" />
+  <img src="assets/screenshots/6.png" width="23%" alt="BetterTrade Insights Coach" />
+  <img src="assets/screenshots/7.png" width="23%" alt="BetterTrade Weekly report" />
+  <img src="assets/screenshots/8.png" width="23%" alt="BetterTrade MT5 Auto Sync" />
 </p>
 
 ## what it does
